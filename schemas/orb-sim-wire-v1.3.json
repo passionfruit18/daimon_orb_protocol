@@ -33,6 +33,10 @@
       "required": ["face_id", "hardware_screen_id"],
       "additionalProperties": false,
       "properties": {
+        "face_id": {
+          "type": "string",
+          "description": "Idealized geometric face identifier in body space."
+        },
         "hardware_screen_id": {
           "type": "string",
           "minLength": 1,
@@ -71,6 +75,10 @@
       "required": ["face_id", "encoding", "data"],
       "additionalProperties": false,
       "properties": {
+        "face_id": {
+          "type": "string",
+          "description": "Idealized geometric face identifier in body space."
+        },
         "width": {
           "type": "integer",
           "minimum": 1
